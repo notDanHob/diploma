@@ -1,0 +1,186 @@
+* {
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: rgb(250, 250, 250);
+    color: #1f2937;
+}
+
+/* Верхняя панель */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    background-color: rgb(156, 181, 237);
+    border-bottom: 1px solid #e5e7eb;
+}
+    
+.tabs {
+    display: flex;
+    gap: 8px;
+}
+
+.tab {
+    padding: 8px 14px;
+    border-radius: 8px;
+    background-color: #f3f4f6;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.tab.active {
+    background-color: #e5e7eb;
+    font-weight: 500;
+}
+
+.tab.home {
+    padding: 8px 10px;
+}
+
+/* Аватар */
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background-color: #e5e7eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* Контент */
+.page {
+    padding: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    margin-bottom: 32px;
+}
+
+.section-title {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+/* Контейнер карточек */
+.recent-projects {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+/* сама полоса прокрутки */
+.recent-projects::-webkit-scrollbar {
+    height: 8px;
+}
+
+/* фон полосы */
+.recent-projects::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 10px;
+}
+
+/* бегунок */
+.recent-projects::-webkit-scrollbar-thumb {
+    background: #c7c7c7;
+    border-radius: 10px; /* скругление */
+}
+
+/* при наведении */
+.recent-projects::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Карточка проекта */
+.project-card {
+    padding: 16px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    border: 1px solid #e5e7eb;
+    cursor: pointer;
+    min-width: 220px;
+}
+
+.project-card:hover {
+    background-color: #f9fafb;
+}
+
+/* Все проекты */
+.all-projects {
+    margin-top: 32px;
+}
+
+.search-input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.project-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.project-item {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+    width: 100%;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: rgb(255, 255, 255);
+  font-size: 16px;
+}
+
+/* название слева */
+.text {
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+}
+
+/* Блок с аватарками и меню справа */
+.right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* Аватарки с наложением */
+.avatars {
+  display: flex;
+}
+
+.avatars img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  margin-left: -10px; /* перекрытие аватарок */
+}
+
+/* Троеточие меню */
+.menu {
+  cursor: pointer;
+  font-size: 20px;
+}
+
+
+.project-item:hover {
+    background-color: #f9fafb;
+}
